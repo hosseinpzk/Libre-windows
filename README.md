@@ -5,6 +5,10 @@ LibreGlance, a small Windows widget that brings my latest Libre reading to my de
 
 The data starts in the Libre app on my phone, flows through Abbott’s LibreView cloud to LibreLinkUp, and from there to LibreGlance.
 
+#Type1Diabetes #FreeStyleLibre #Windows #Monitoring
+
+
+
 https://drive.google.com/drive/folders/19GGDfkktip1vM6Hlwrd-Ef67VsJQFREi?usp=sharing
 
 
